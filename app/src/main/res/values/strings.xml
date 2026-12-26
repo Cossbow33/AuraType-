@@ -1,0 +1,119 @@
+<resources>
+    <string name="app_name">AuraType</string>
+    <string name="ime_name">AuraType Keyboard</string>
+    <string name="ime_subtype_en_us">English (US)</string>
+    <string name="ime_subtype_en_in">English (India / Hinglish)</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_setup">Setup</string>
+    <string name="nav_customize">Style</string>
+    <string name="nav_ai">AI</string>
+    <string name="nav_privacy">Privacy</string>
+
+    <!-- Common -->
+    <string name="brand_tagline">Smart writing, effortlessly yours</string>
+    <string name="cd_auratype_logo">AuraType logo</string>
+    <string name="cd_hero_banner">Translucent frosted keyboard keys illuminated in violet light</string>
+    <string name="cd_status_active">Keyboard is active</string>
+    <string name="cd_status_enabled">Keyboard is enabled but not selected</string>
+    <string name="cd_status_disabled">Keyboard is not enabled</string>
+    <string name="cd_back">Navigate back</string>
+
+    <!-- Home Dashboard -->
+    <string name="home_welcome_eyebrow">SMART KEYBOARD STUDIO</string>
+    <string name="home_welcome_title">Write with clarity in every app.</string>
+    <string name="home_status_section">Keyboard Status</string>
+    <string name="home_status_ready_title">AuraType is active</string>
+    <string name="home_status_ready_body">Ready to use across messages, notes, email, and browsers.</string>
+    <string name="home_status_enabled_title">One step left</string>
+    <string name="home_status_enabled_body">AuraType is enabled in Settings. Select it as your default keyboard to start typing.</string>
+    <string name="home_status_disabled_title">Setup required</string>
+    <string name="home_status_disabled_body">Enable AuraType in Android input settings, then switch to it from your keyboard picker.</string>
+    <string name="home_btn_enable_keyboard">Enable Keyboard</string>
+    <string name="home_btn_select_keyboard">Select as Default</string>
+    <string name="home_btn_open_setup">Open Setup Guide</string>
+    <string name="home_btn_refresh">Refresh</string>
+    <string name="home_btn_try_keyboard">Try Typing</string>
+    <string name="home_shortcuts_section">AI Writing Toolkit</string>
+    <string name="home_quick_settings_section">Quick Access</string>
+    <string name="home_ai_pending_badge">Setup Pending</string>
+    <string name="home_ai_pending_note">Connect Firebase AI Logic to unlock live Gemini rewriting, tone control, and Hinglish conversion.</string>
+
+    <!-- Setup Flow -->
+    <string name="setup_title">Keyboard Setup</string>
+    <string name="setup_subtitle">Follow these two official Android steps to activate AuraType safely.</string>
+    <string name="setup_step_1_title">Enable AuraType in Settings</string>
+    <string name="setup_step_1_body">Open Android\'s On-screen keyboard settings and toggle AuraType Keyboard on. Android shows a standard system privacy notice for all custom keyboards.</string>
+    <string name="setup_step_1_done">AuraType is enabled in Android settings.</string>
+    <string name="setup_step_1_cta">Open Input Settings</string>
+    <string name="setup_step_2_title">Select AuraType as Default</string>
+    <string name="setup_step_2_body">Open the system keyboard switcher and choose AuraType Keyboard as your active input method.</string>
+    <string name="setup_step_2_done">AuraType is your active default keyboard.</string>
+    <string name="setup_step_2_cta">Switch Keyboard</string>
+    <string name="setup_step_3_title">Test Live Typing</string>
+    <string name="setup_step_3_body">Tap the field below to bring up your keyboard and test letters, symbols, shift, and toolbar controls.</string>
+    <string name="setup_test_label">Practice typing here</string>
+    <string name="setup_test_placeholder">Tap here to open AuraType Keyboard…</string>
+    <string name="setup_privacy_note">AuraType never sends passwords or sensitive fields to any server.</string>
+    <string name="setup_status_pill_done">Done</string>
+    <string name="setup_status_pill_next">Next</string>
+    <string name="setup_status_pill_waiting">Locked</string>
+    <string name="setup_settings_error">Unable to open input method settings on this device.</string>
+    <string name="setup_refresh_hint">Status updates automatically when you return from Settings.</string>
+
+    <!-- Customize Screen -->
+    <string name="customize_title">Customization</string>
+    <string name="customize_subtitle">Shape how AuraType looks, sounds, and feels under your thumbs.</string>
+    <string name="customize_preview_label">Live Keyboard Preview</string>
+    <string name="customize_appearance">Appearance</string>
+    <string name="customize_theme_mode">Theme Mode</string>
+    <string name="customize_accent_color">Accent Color</string>
+    <string name="customize_layout">Layout &amp; Typing</string>
+    <string name="customize_height">Keyboard Height</string>
+    <string name="customize_font_size">Key Label Size</string>
+    <string name="customize_key_borders">Key Borders</string>
+    <string name="customize_key_borders_desc">Show subtle outlines around individual keys</string>
+    <string name="customize_number_row">Dedicated Number Row</string>
+    <string name="customize_number_row_desc">Keep digits 1–0 visible above the top letter row</string>
+    <string name="customize_emoji_shortcut">Emoji Quick Key</string>
+    <string name="customize_emoji_shortcut_desc">Display an emoji switcher button next to the spacebar</string>
+    <string name="customize_feedback">Feedback</string>
+    <string name="customize_key_sound">Key Click Sound</string>
+    <string name="customize_key_sound_desc">Play a soft system click sound on tap</string>
+    <string name="customize_vibration">Haptic Feedback</string>
+    <string name="customize_vibration_desc">Subtle vibration pulse when pressing keys</string>
+
+    <!-- AI Settings Screen -->
+    <string name="ai_title">AI Preferences</string>
+    <string name="ai_subtitle">Control when AuraType processes text and how your writing sounds.</string>
+    <string name="ai_connection_title">Gemini Connection Required</string>
+    <string name="ai_connection_body">Live AI features (Grammar Fix, Rewrite, Tone Changer, Hinglish-to-English, and Vocabulary Booster) run securely through Firebase AI Logic with App Check—no API keys are stored in the app. Accept the Firebase setup prompt in chat when you\'re ready to connect live Gemini models.</string>
+    <string name="ai_mode_section">Assistance Mode</string>
+    <string name="ai_auto_mode_title">Automatic Mode</string>
+    <string name="ai_auto_mode_desc">Surface gentle spelling and grammar chips as you type without replacing full sentences.</string>
+    <string name="ai_manual_mode_title">Manual AI Fix</string>
+    <string name="ai_manual_mode_desc">Only analyze text when you explicitly tap AI Fix, Rewrite, or Tone in the keyboard toolbar.</string>
+    <string name="ai_tone_section">Default Writing Tone</string>
+    <string name="ai_language_section">Preferred Language</string>
+    <string name="ai_features_section">Included Capabilities</string>
+
+    <!-- Privacy Screen -->
+    <string name="privacy_title">Privacy &amp; Safety</string>
+    <string name="privacy_subtitle">Built from the ground up to respect what you type.</string>
+    <string name="privacy_hero_title">Your keystrokes stay on your device.</string>
+    <string name="privacy_hero_body">AuraType never streams your typing to external servers in the background and never records passwords, OTPs, or payment details.</string>
+    <string name="privacy_policy_section">How AuraType Handles Text</string>
+    <string name="privacy_controls_section">Sensitive Input Protection</string>
+    <string name="privacy_password_guard">Auto-pause on password fields</string>
+    <string name="privacy_password_guard_desc">Always active. AI toolbar buttons and suggestion logs automatically lock whenever Android marks a field as sensitive.</string>
+    <string name="privacy_local_prefs">Settings stored locally only</string>
+    <string name="privacy_local_prefs_desc">Theme, height, tone, and feedback preferences are saved on-device using Android DataStore.</string>
+
+    <!-- Keyboard IME -->
+    <string name="ime_toolbar_ai_fix">AI Fix</string>
+    <string name="ime_toolbar_rewrite">Rewrite</string>
+    <string name="ime_toolbar_tone">Tone</string>
+    <string name="ime_ai_connect_notice">Connect Firebase AI Logic in AuraType to run live AI actions.</string>
+    <string name="ime_password_notice">AI paused for sensitive input</string>
+</resources>

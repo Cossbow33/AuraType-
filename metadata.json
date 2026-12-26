@@ -1,0 +1,6 @@
+{
+  "name": "AuraType",
+  "description": "AI-powered smart Android keyboard and writing assistant with grammar correction, rewriting, tone adjustment, Hinglish-to-English conversion, and deep customization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
